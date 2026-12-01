@@ -1,3 +1,4 @@
+
 # AGRI360 PLATEAU
 
 AGRI360 PLATEAU is a role-based agricultural platform in development for Plateau State. It includes local implementations of farm and harvest management, AI-supported crop diagnosis, marketplace activity, storage and logistics, farming assistance, government analytics, and external integration fallbacks. No production deployment, government partnership, farmer adoption, or measured impact is claimed.
@@ -110,3 +111,6 @@ See [deployment guide](docs/DEPLOYMENT.md).
 ## Production status
 
 The repository is not production-ready. Migrations, including `0014_sensitive_update_hardening.sql`, must be applied and tested against a staging Supabase project. Production credentials, provider approvals, account configuration, backup/recovery verification, authenticated smoke testing and privacy/legal sign-off are outstanding. Do not copy real farmer or government data into development or demonstration environments.
+# agri360-plateau
+AI-powered agricultural ecosystem connecting farmers, buyers, experts, and government institutions across Plateau State, Nigeria.
+210d010fe16d53378a43ed9b9a6f0d70cc1c2979
